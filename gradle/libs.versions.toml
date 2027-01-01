@@ -1,8 +1,8 @@
 [versions]
 agp = "9.4.0"
 kotlin = "2.4.20"
-appcompat = "1.7.1"
-core-ktx = "1.17.0"
+appcompat = "1.8.0"
+core-ktx = "1.20.0"
 activity = "1.11.0"
 material = "1.13.0"
 recyclerview = "1.4.0"
